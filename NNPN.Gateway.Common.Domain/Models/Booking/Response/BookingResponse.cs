@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace NNPN.Gateway.Common.Domain.Models.Booking
+{
+    public class BookingResponse
+    {
+        public int ID { get; set; }
+        public string Message { get; set; }
+        public string CarrierCode { get; set; }
+        public string BookingCode { get; set; }
+        public string TransactionId { get; set; }
+    }
+}

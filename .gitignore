@@ -1,0 +1,13 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/NNPN.Framework/bin
+/NNPN.Framework/obj
+/NNPN.Framework.Internal/bin
+/NNPN.Framework.Internal/obj
+/NNPN.Framework.Logging/bin
+/NNPN.Framework.Logging/obj
+/NNPN.Gateway.Common.Domain/obj
+/NNPN.Gateway.Common.Domain/bin
+/.vs
