@@ -21,7 +21,7 @@ namespace NNPN.Framework.Internal.Data
             {
                 var result = base.ExecStoredProc<ReturnMessage>(storeName, paramObj).FirstOrDefault();
 
-                if (result.ID == -999)
+                if (result.Id == -999)
                 {
                     base.InsertRuntimeErrorBDLog(storeName, paramObj, result.Message);
 

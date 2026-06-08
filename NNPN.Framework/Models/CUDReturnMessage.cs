@@ -7,17 +7,17 @@ namespace NNPN.Framework.Models
     {
         public ReturnMessage()
         {
-            ID = -1;
+            Id = -1;
             Message = string.Empty;
         }
 
         public ReturnMessage(int id, string msg)
         {
-            this.ID = id;
+            this.Id = id;
             this.Message = msg;
         }
 
-        public int ID { get; set; }
+        public int Id { get; set; }
 
         private string _message;
 
